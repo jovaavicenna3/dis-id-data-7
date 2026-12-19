@@ -1,0 +1,62 @@
+{
+  "title": "Aladdin (1992)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Aladdin (1992).mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1096,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1469,
+      "default": false
+    },
+    {
+      "id": "arabic",
+      "lang": "ar",
+      "label": "Arabic",
+      "file": "subs/arabic.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1303,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0103639",
+  "createdAt": "2026-12-19T10:28:25Z",
+  "imdbId": "tt0103639",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ar",
+      "lang": "ar",
+      "label": "Arabic",
+      "default": false,
+      "uri": "audio_ar/index.m3u8"
+    }
+  ]
+}
